@@ -1,15 +1,15 @@
-﻿# Paulo Victor â€” BI & Data Portfolio
+﻿# Paulo Victor BI & Data Portfolio
 
-PortfÃ³lio profissional bilÃ­ngue (PT/EN), migrado do Notion para um site estÃ¡tico.
+Portfólio profissional bilíngue (PT/EN), migrado do Notion para um site estático.
 
-## ConteÃºdo
+## Conteúdo
 
-- Perfil profissional, ferramentas e experiÃªncia
+- Perfil profissional, ferramentas e experiência
 - Cinco estudos de caso
 - Galerias com imagens originais dos projetos
-- AlternÃ¢ncia de idioma com preferÃªncia salva no navegador
-- Layout responsivo e acessÃ­vel
-- CurrÃ­culo para download
+- Alternância de idioma com preferência salva no navegador
+- Layout responsivo e acessível
+- CurrÃículo para download
 
 ## Executar localmente
 
@@ -23,5 +23,5 @@ Depois acesse `http://localhost:8000`.
 
 ## PublicaÃ§Ã£o
 
-O site nÃ£o possui etapa de build. No GitHub Pages, publique a branch principal a partir da pasta raiz.
+O site não possui etapa de build. No GitHub Pages, publique a branch principal a partir da pasta raiz.
 
