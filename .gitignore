@@ -1,0 +1,5 @@
+# Migration utilities and source snapshots (not part of the published site)
+extract_notion_portfolio.ps1
+download_notion_assets.ps1
+notion-projects.json
+asset-manifest.json

@@ -1,0 +1,154 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PortfÃ³lio de Paulo Victor, Analista de BI e Dados: SQL, Python, Power BI, GoodData e pipelines ETL.">
+  <meta name="theme-color" content="#081520">
+  <meta property="og:title" content="Paulo Victor | BI & Data Analyst">
+  <meta property="og:description" content="Dados confiÃ¡veis, decisÃµes claras e soluÃ§Ãµes de BI orientadas ao negÃ³cio.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile.png">
+  <title>Paulo Victor | BI & Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteÃºdo</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Paulo Victor - inÃ­cio">
+      <span class="brand-mark">PV</span>
+      <span>Paulo Victor</span>
+    </a>
+    <nav aria-label="NavegaÃ§Ã£o principal">
+      <a href="#about" data-i18n="navAbout">Sobre</a>
+      <a href="#projects" data-i18n="navProjects">Projetos</a>
+      <a href="#experience" data-i18n="navExperience">ExperiÃªncia</a>
+      <a href="#contact" data-i18n="navContact">Contato</a>
+    </nav>
+    <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch to English">
+      <span class="active">PT</span><span>EN</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">BI & DATA ANALYST Â· BELÃ‰M, BRASIL</p>
+        <h1 data-i18n="heroTitle">Transformo dados operacionais em decisÃµes claras.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Desenvolvo dashboards, modelos de dados e pipelines que conectam a realidade tÃ©cnica do ERP Ã s mÃ©tricas que a gestÃ£o precisa acompanhar.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="seeProjects">Ver projetos</a>
+
+        </div>
+        <ul class="quick-facts" aria-label="Resumo profissional">
+          <li><strong>5</strong><span data-i18n="factProjects">estudos de caso</span></li>
+          <li><strong>SQL Â· BI Â· ETL</strong><span data-i18n="factFocus">foco tÃ©cnico</span></li>
+          <li><strong>ERP â†’ KPI</strong><span data-i18n="factValue">ponte para decisÃ£o</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="assets/profile.png" alt="Paulo Victor">
+        </div>
+        <div class="status-card">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="status">Aberto a oportunidades em Dados e BI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">PERFIL</p>
+        <h2 data-i18n="aboutTitle">Dados com contexto de negÃ³cio.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p data-i18n="aboutP1">Sou Analista de BI & Dados na TOTVS Norte. Mapeio estruturas do ERP Protheus, desenvolvo dashboards em GoodData e traduzo regras operacionais em indicadores confiÃ¡veis.</p>
+          <p data-i18n="aboutP2">Antes disso, participei do ObservatÃ³rio do Turismo do ParÃ¡, integrando dados de quatro setores e fontes como IPEA, IBGE e Infraero para apoiar polÃ­ticas pÃºblicas estaduais.</p>
+          <p data-i18n="aboutP3">Minha formaÃ§Ã£o em Engenharia Naval pela UFPA fortaleceu uma abordagem orientada a sistemas, modelagem e resoluÃ§Ã£o estruturada de problemas.</p>
+        </div>
+        <div class="skills-panel">
+          <h3 data-i18n="toolkit">Ferramentas</h3>
+          <div class="skill-groups">
+            <div><span>ANÃLISE</span><p>SQL, Python, Pandas, NumPy, estatÃ­stica</p></div>
+            <div><span>BI</span><p>Power BI, GoodData, Excel, DAX</p></div>
+            <div><span>ENGENHARIA</span><p>ETL, CloudConnect, Power Query, Git</p></div>
+            <div><span>MÃ‰TODO</span><p>CRISP-DM, discovery, documentaÃ§Ã£o, storytelling</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow" data-i18n="projectsEyebrow">PROJETOS SELECIONADOS</p>
+          <h2 data-i18n="projectsTitle">Da pergunta ao impacto.</h2>
+        </div>
+        <p data-i18n="projectsIntro">Cinco estudos de caso cobrindo BI, dados pÃºblicos, comportamento de usuÃ¡rios, sustentabilidade e operaÃ§Ãµes financeiras.</p>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="experienceEyebrow">TRAJETÃ“RIA</p>
+        <h2 data-i18n="experienceTitle">ExperiÃªncia profissional.</h2>
+      </div>
+      <div class="timeline">
+        <article>
+          <div class="timeline-period">2025 â€” <span data-i18n="present">Presente</span></div>
+          <div>
+            <h3 data-i18n="role1">Analista de BI</h3>
+            <p class="company">TOTVS Norte Â· BelÃ©m, PA</p>
+            <p data-i18n="role1Desc">Dashboards em GoodData, consultas SQL, pipelines no CloudConnect, validaÃ§Ã£o de indicadores e discovery de requisitos em ambientes ERP.</p>
+          </div>
+        </article>
+        <article>
+          <div class="timeline-period">2022 â€” 2023</div>
+          <div>
+            <h3 data-i18n="role2">Analista de Dados</h3>
+            <p class="company">LANO (UFPA) / SETUR-PA Â· BelÃ©m, PA</p>
+            <p data-i18n="role2Desc">IntegraÃ§Ã£o de fontes pÃºblicas, automaÃ§Ã£o de coleta e dashboards em Power BI para o ObservatÃ³rio do Turismo do ParÃ¡.</p>
+          </div>
+        </article>
+        <article>
+          <div class="timeline-period">2019 â€” 2024</div>
+          <div>
+            <h3 data-i18n="education">Bacharelado em Engenharia Naval</h3>
+            <p class="company">Universidade Federal do ParÃ¡ (UFPA)</p>
+            <p data-i18n="educationDesc">FormaÃ§Ã£o quantitativa com base em modelagem, otimizaÃ§Ã£o e pensamento sistÃªmico.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow" data-i18n="contactEyebrow">CONTATO</p>
+      <h2 data-i18n="contactTitle">Vamos transformar dados em uma decisÃ£o melhor?</h2>
+      <p data-i18n="contactText">Estou disponÃ­vel para conversar sobre oportunidades em Dados, BI e Analytics.</p>
+      <div class="contact-actions">
+        <a class="button light" href="mailto:paulo-victor_11@hotmail.com">paulo-victor_11@hotmail.com</a>
+        <a class="text-link" href="https://www.linkedin.com/in/paulo-victor" target="_blank" rel="noopener">LinkedIn â†—</a>
+        <a class="text-link" href="https://github.com/pv-viegas" target="_blank" rel="noopener">GitHub â†—</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Â© <span id="year"></span> Paulo Victor</span>
+    <span data-i18n="footer">ConstruÃ­do com HTML, CSS e JavaScript.</span>
+  </footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" type="button" aria-label="Fechar">Ã—</button>
+    <div id="dialogContent"></div>
+  </dialog>
+</body>
+</html>
+
